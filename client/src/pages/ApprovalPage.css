@@ -1,0 +1,117 @@
+.approval-container {
+  min-height: 100vh;
+  background-color: var(--primary-dark);
+  display: flex;
+  flex-direction: column;
+}
+
+.form-control-custom {
+  background: #f8fafc;
+  border: 2px solid #e1e8ed;
+  border-radius: 8px;
+  padding: 12px 16px;
+  transition: all 0.2s ease;
+}
+
+.form-control-custom:focus {
+  background: white;
+  border-color: #22d1aa;
+  box-shadow: 0 0 0 3px rgba(34, 209, 170, 0.1);
+  outline: none;
+}
+
+.action-card {
+  height: 100%;
+  border: 2px solid transparent;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.action-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2) !important;
+}
+
+.action-card.ec2 {
+  border-color: #1abc9c;
+}
+
+.action-card.mongo {
+  border-color: #3498db;
+}
+
+.action-card.apache {
+  border-color: #9b59b6;
+}
+
+.action-card.reject {
+  border-color: #e74c3c;
+  background: linear-gradient(135deg, #fff5f5, white);
+}
+
+.action-icon {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.action-icon.ec2 {
+  background: linear-gradient(135deg, #1abc9c, #16a085);
+}
+
+.action-icon.mongo {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+}
+
+.action-icon.apache {
+  background: linear-gradient(135deg, #9b59b6, #8e44ad);
+}
+
+.action-icon.reject {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+}
+
+.status-panel {
+  background: #f8fafc;
+  border-left: 5px solid #22d1aa;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-top: 1.5rem;
+  min-height: 100px;
+}
+
+.alert-custom {
+  border: none;
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0;
+}
+
+.alert-success-custom {
+  background: rgba(26, 188, 156, 0.1);
+  color: #155724;
+  border-left: 4px solid #1abc9c;
+}
+
+.alert-error-custom {
+  background: rgba(231, 76, 60, 0.1);
+  color: #721c24;
+  border-left: 4px solid #e74c3c;
+}
+
+.alert-info-custom {
+  background: rgba(52, 152, 219, 0.1);
+  color: #0c5460;
+  border-left: 4px solid #3498db;
+}
+
+.alert-warning-custom {
+  background: rgba(241, 196, 15, 0.1);
+  color: #856404;
+  border-left: 4px solid #f1c40f;
+}

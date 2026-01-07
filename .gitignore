@@ -1,0 +1,7 @@
+/client/node_modules/
+/server/node_modules/
+ankercloud_images.tar
+*.pem
+.cache/
+build/
+dist/

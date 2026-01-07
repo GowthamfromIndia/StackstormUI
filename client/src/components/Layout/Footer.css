@@ -1,0 +1,17 @@
+.footer-ankercloud {
+  background: rgba(8, 36, 47, 0.95);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid rgba(34, 209, 170, 0.2);
+  padding: 1rem 0;
+  margin-top: auto;
+  color: #a0b3c0;
+  font-size: 0.85rem;
+}
+
+.footer-ankercloud p {
+  margin: 0;
+}
+
+.footer-ankercloud i {
+  color: #22d1aa;
+}

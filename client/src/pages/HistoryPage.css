@@ -1,0 +1,29 @@
+.history-container {
+  min-height: 100vh;
+  background-color: var(--primary-dark);
+  display: flex;
+  flex-direction: column;
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table th {
+  font-weight: 600;
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.table tbody tr {
+  transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+  background-color: rgba(34, 209, 170, 0.05) !important;
+  cursor: pointer;
+}
+
+.table td {
+  vertical-align: middle;
+}

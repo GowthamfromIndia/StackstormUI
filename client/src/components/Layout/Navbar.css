@@ -1,0 +1,64 @@
+.navbar-ankercloud {
+  background: rgba(8, 36, 47, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(34, 209, 170, 0.2);
+  padding: 0.75rem 0;
+}
+
+.brand-logo {
+  background: linear-gradient(to right, #22d1aa, #3498db);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-weight: 600;
+  font-size: 1.4rem;
+  text-decoration: none;
+}
+
+.brand-logo:hover {
+  text-decoration: none;
+}
+
+.badge.bg-teal {
+  background: #22d1aa !important;
+  color: white;
+}
+
+.nav-tabs-custom {
+  background: rgba(209, 209, 209, 0.05);
+  border-radius: 8px;
+  border: none;
+  padding: 2px;
+}
+
+.nav-tabs-custom .nav-link {
+  color: #a0b3c0;
+  border: none;
+  border-radius: 6px;
+  padding: 10px 20px;
+  margin: 0 2px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  text-decoration: none;
+}
+
+.nav-tabs-custom .nav-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+}
+
+.nav-tabs-custom .nav-link.active {
+  background: rgba(34, 209, 170, 0.15);
+  color: #22d1aa;
+  border-bottom: 2px solid #22d1aa;
+}
+
+.btn-outline-teal {
+  color: #22d1aa;
+  border-color: #22d1aa;
+}
+
+.btn-outline-teal:hover {
+  background: #22d1aa;
+  color: white;
+}
